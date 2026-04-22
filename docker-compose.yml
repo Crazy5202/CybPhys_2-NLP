@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  llm-service:
+    build: .
+    container_name: sms_spam_llm
+    ports:
+      - "8000:8000"  # FastAPI
+      - "11434:11434" # Ollama
+    tty: true
