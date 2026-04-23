@@ -7,4 +7,6 @@ services:
     ports:
       - "8000:8000"  # FastAPI
       - "11434:11434" # Ollama
+    environment:
+      - OLLAMA_HOST=0.0.0.0:11434
     tty: true
